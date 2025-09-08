@@ -1,0 +1,42 @@
+export const data = [
+  {
+    question: "Which of the following is not a feature of OOP?",
+    option1: "Encapsulation",
+    option2: "Polymorphism",
+    option3: "Inheritance",
+    option4: "Compilation",
+    ans: 4,
+  },
+  {
+    question: "Which OOP principle states that implementation details should be hidden from the user?",
+    option1: "Abstraction",
+    option2: "Polymorphism",
+    option3: "Inheritance",
+    option4: "Overloading",
+    ans: 1,
+  },
+  {
+    question: "Which OOP concept allows the same function to behave differently based on the object?",
+    option1: "Encapsulation",
+    option2: "Polymorphism",
+    option3: "Inheritance",
+    option4: "Composition",
+    ans: 2,
+  },
+  {
+    question: "Which keyword is used to inherit a class in C++?",
+    option1: "super",
+    option2: "inherits",
+    option3: "extends",
+    option4: ":",
+    ans: 4,
+  },
+  {
+    question: "Which of the following is an example of runtime polymorphism?",
+    option1: "Function Overloading",
+    option2: "Operator Overloading",
+    option3: "Virtual Functions",
+    option4: "Template Functions",
+    ans: 3,
+  },
+];
